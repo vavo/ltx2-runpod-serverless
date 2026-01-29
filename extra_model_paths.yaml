@@ -1,0 +1,9 @@
+comfyui:
+  base_path: /workspace/ComfyUI
+
+  checkpoints: /workspace/models/checkpoints
+  loras: /workspace/models/loras
+  vae: /workspace/models/vae
+  clip: /workspace/models/clip
+  unet: /workspace/models/unet
+
